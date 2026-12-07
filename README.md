@@ -38,3 +38,6 @@ Created a three page interactive dashboard:
 1. Executive sales dashboard-Revenue, orders, customers, average order value and marketing channel performance.
 2. Customer and Product Analytics: Customer segmentation, loyalty analysis,category revenue and product profitability
 3. Operations and Customer Experience: operational and customer experience performance.
+## Power BI Dashboard Preview
+### 1. Executive sales dashboard
+![Executive Sales Dashboard] (Dashboard_screenshots/Page 1 Executive Sales Dashboard.png)
