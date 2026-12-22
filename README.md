@@ -42,6 +42,6 @@ Created a three page interactive dashboard:
 ### 1. Executive sales dashboard 
 ![Executive Sales Dashboard](./Dashboard_screenshots/Page%201%20Executive%20Sales%20Dashboard.png)
 ### 2. Customer and Product Analytics
-![Customer and Product Analytics](Dashboard_screenshots/Page_2_Customer_Product_Analysis.png)
+![Customer and Product Analytics](Dashboard_screenshots/Page%202%20Customer%20Product%20Analysis.png)
 ### 3. Operations and Customer Experience
-![Operations and Customer Eperience](Dashboard_screenshots/Page_3_Operations_Customer_Experience.png)
+![Operations and Customer Eperience](Dashboard_screenshots/Page%203%20Operations%20Customer%20Experience.png)
