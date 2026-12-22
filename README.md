@@ -39,8 +39,8 @@ Created a three page interactive dashboard:
 2. Customer and Product Analytics: Customer segmentation, loyalty analysis,category revenue and product profitability
 3. Operations and Customer Experience: operational and customer experience performance.
 ## Power BI Dashboard Preview
-### 1. Executive sales dashboard
-Dashboard_screenshots/Page 1 Executive Sales Dashboard.png
+### 1. Executive sales dashboard 
+Page 1 Executive Sales Dashboard.png
 ### 2. Customer and Product Analytics
 ![Customer and Product Analytics](Dashboard_screenshots/Page_2_Customer_Product_Analysis.png)
 ### 3. Operations and Customer Experience
