@@ -40,7 +40,7 @@ Created a three page interactive dashboard:
 3. Operations and Customer Experience: operational and customer experience performance.
 ## Power BI Dashboard Preview
 ### 1. Executive sales dashboard 
-Executive_Sales_Dashboard.png
+![Executive Sales Dashboard](./Dashboard_screenshots/Page%201%20Executive%20Sales%20Dashboard.png)
 ### 2. Customer and Product Analytics
 ![Customer and Product Analytics](Dashboard_screenshots/Page_2_Customer_Product_Analysis.png)
 ### 3. Operations and Customer Experience
